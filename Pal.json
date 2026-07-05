@@ -2,7 +2,7 @@
   "Author": "Codaaaaaa",
   "Name": "AutoPalExplorer",
   "InternalName": "AutoPalExplorer",
-  "AssemblyVersion": "1.0.0.19",
+  "AssemblyVersion": "1.0.0.20",
   "Description": "测试用",
   "ApplicableVersion": "any",
   "Tags": [
@@ -10,7 +10,7 @@
     "deepdungeon",
     "navigation"
   ],
-  "DalamudApiLevel": 14,
+  "DalamudApiLevel": 15,
   "LoadRequiredState": 0,
   "LoadSync": false,
   "CanUnloadAsync": false,
